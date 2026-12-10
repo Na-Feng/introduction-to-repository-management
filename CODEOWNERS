@@ -1,0 +1,8 @@
+# Core functionality - changes here should be rare!
+/src/app.py                @Na-Feng
+/src/backend/database.py   @Na-Feng
+/src/backend/routers/auth.py   @Na-Feng
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/    @Na-Feng
+# End
